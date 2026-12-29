@@ -1,7 +1,7 @@
 """LangChain agent for live verified work email enrichment using PeopleSearch.im API.
 
 Unfound work emails are refunded automatically to your prepaid credit balance.
-Prepaid packs ($19-$299, never expire): https://peoplesearch.im/pricing
+Prepaid packs ($19-$299, valid for 12 months): https://peoplesearch.im/pricing
 """
 import os
 import requests
